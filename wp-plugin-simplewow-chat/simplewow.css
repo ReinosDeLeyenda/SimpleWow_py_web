@@ -1,0 +1,11 @@
+#sw-chat-container { background:#08121E; color:#E0F2FE; border:1px solid #1E3A5F; border-radius:14px; padding:22px; max-width:740px; margin:20px auto; font-family:system-ui,-apple-system,sans-serif; }
+#sw-chat-container h3 { color:#7DD3FC; margin:0 0 16px 0; font-size:20px; display:flex; align-items:center; justify-content:space-between; }
+.sw-input, .sw-select { background:#0F2137; border:1px solid #38BDF8; color:#E0F2FE; border-radius:6px; padding:10px 12px; font-size:14px; width:100%; box-sizing:border-box; margin-bottom:10px; }
+.sw-btn { background:#163859; color:#7DD3FC; border:1px solid #38BDF8; border-radius:6px; padding:10px 16px; font-weight:600; cursor:pointer; }
+.sw-btn-char { display:flex; justify-content:space-between; align-items:center; width:100%; background:#132D46; color:#E0F2FE; border:1px solid #1E3A5F; padding:12px 14px; border-radius:8px; margin-bottom:8px; cursor:pointer; font-size:14px; }
+#sw-messages { height:360px; overflow-y:auto; background:#0A1829; border:1px solid #1E3A5F; border-radius:8px; padding:12px; margin-bottom:10px; font-size:14px; line-height:1.45; }
+.sw-msg-Guild { color:#4ADE80; } .sw-msg-Officer { color:#22C55E; } .sw-msg-Say { color:#E0F2FE; }
+.sw-msg-Yell { color:#F87171; } .sw-msg-Whisper, .sw-msg-WhisperInform { color:#FF80FF; }
+.sw-msg-Party { color:#93C5FD; } .sw-msg-Raid { color:#FB923C; } .sw-msg-System { color:#7DD3FC; }
+.sw-msg-Channel { color:#FFC0C0; } .sw-row { display:flex; gap:8px; }
+#sw-logs { font-size:12px; color:#94A3B8; margin-top:10px; min-height:18px; }
